@@ -1,0 +1,55 @@
+name: pokecard_dex
+description: "Una aplicación de lista infinita de Pokémon TCG con búsqueda y filtros."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flutter_bloc: ^8.1.3
+  bloc: ^8.1.2
+  equatable: ^2.0.5
+  dio: ^5.4.0
+  bloc_concurrency: ^0.2.3
+  stream_transform: ^2.1.0
+  go_router: ^13.2.0
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  bloc_test: ^9.1.5
+  mocktail: ^1.0.3
+  
+  # 1. PAQUETES NUEVOS PARA ICONO Y SPLASH
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.10
+
+  flutter_lints: ^2.0.0
+
+# 2. CONFIGURACIÓN PARA EL ICONO
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png" # Asegúrate que esta ruta es correcta
+  min_sdk_android: 21
+
+# 3. CONFIGURACIÓN PARA EL SPLASH SCREEN
+flutter_native_splash:
+  color: "#FFFFFF" # Color de fondo del splash (Blanco)
+  image: assets/icon.png # La misma imagen del icono
+  android_12:
+    color: "#FFFFFF" # Color para Android 12+
+    image: assets/icon.png
+
+flutter:
+  uses-material-design: true
+
+  # 4. DECLARACIÓN DE ASSETS
+  assets:
+    - assets/
